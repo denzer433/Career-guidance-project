@@ -18,3 +18,18 @@ def send_welcome(message):
 
     # Отправляем сообщение обратно пользователю
     bot.reply_to(message, welcome_text)
+
+
+def main():
+    """
+    Основная функция для запуска бота.
+    Бесконечно опрашивает серверы Telegram на наличие новых сообщений.
+    """
+    print("Бот запущен и готов к работе!")
+    print("Нажмите Ctrl+C для остановки")
+
+    # Запускаем бота
+    bot.infinity_polling()
+
+if __name__ == "__main__":
+    main()
